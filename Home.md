@@ -29,7 +29,7 @@ Creates a map with layer0 as bedrock, followed by 64 stone (default when no gene
 
     /mvcreate space normal -g CleanroomGenerator:.
 
-Creates an empty 'space' map (Exactly the same as the NullTerrain Generator).
+Creates an empty 'space' map (Exactly the same as the NullTerrain Generator or StyxSpace minus the glowstone).
 
     /mvcreate ocean normal -g CleanroomGenerator:9,stone,3,dirt,7,sand,9,water
 
