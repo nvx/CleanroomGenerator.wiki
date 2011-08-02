@@ -23,10 +23,14 @@ If the generator id is prefixed with a "." character, layer0 will not be generat
 
 Creates a map with only layer0 as bedrock.
 
-    /mvcreate cleanroom normal -g CleanroomGenerator:.
-
-Creates an empty 'space' map.
-
     /mvcreate cleanroom normal -g CleanroomGenerator
 
 Creates a map with layer0 as bedrock, followed by 64 stone (default when no generator id is specified).
+
+    /mvcreate space normal -g CleanroomGenerator:.
+
+Creates an empty 'space' map (Exactly the same as the NullTerrain Generator).
+
+    /mvcreate ocean normal -g CleanroomGenerator:9,stone,3,dirt,7,sand,9,water
+
+Creates an ocean map (Exactly the same as the OceanWorld Generator).
