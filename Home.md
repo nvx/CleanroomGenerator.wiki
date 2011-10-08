@@ -1,5 +1,5 @@
 ## About CleanroomGenerator
-This plugin can be used by world managers such as [Multiverse (version 2.0+)](https://github.com/Herocraft/Multiverse-Core/wiki) as a Custom Chunk Generator to create customizable flat clean room style worlds.
+This plugin can be used by world managers such as [Multiverse (version 2.0+)](https://github.com/Multiverse/Multiverse-Core/wiki) as a Custom Chunk Generator to create customizable flat clean room style worlds.
 
 Your world manager must support Custom Chunk Generation or this will not work. Multiverse only supports it in version 2.0 and later.
 ## How do I use it?
