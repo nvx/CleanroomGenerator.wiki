@@ -27,9 +27,10 @@ Creates a map with only layer0 as bedrock.
 
 Creates a map with layer0 as bedrock, followed by 64 stone (default when no generator id is specified).
 
-    /mvcreate space normal -g CleanroomGenerator:.
+    /mvcreate space normal -t flat -g CleanroomGenerator:.
 
 Creates an empty 'space' map (Exactly the same as the NullTerrain Generator or StyxSpace minus the glowstone).
+Use `-t flat` because of the "black void" around the world. This fakes the world to the FLAT type and clients see beautiful blue void.
 
     /mvcreate ocean normal -g CleanroomGenerator:9,stone,3,dirt,7,sand,9,water
 
