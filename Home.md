@@ -22,7 +22,7 @@ If the generator id is prefixed with a "." character, layer0 will not be generat
 
 ### Modern block naming example:
 
-    /mvcreate cleanroom noraml -g CleanroomGenerator:1|minecraft:grass_block[snowy=true]
+    /mvcreate cleanroom normal -g CleanroomGenerator:1|minecraft:grass_block[snowy=true]
 
 ### Some more examples:
 
